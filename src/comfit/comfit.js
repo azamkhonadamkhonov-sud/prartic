@@ -1,0 +1,1 @@
+export const url="https://69b7ccdbffbcd0286096375e.mockapi.io/users"
